@@ -27,19 +27,19 @@ There are several mt commands that have been replicated:
     [[unlock|unlock]]  - Unlocks the tape door
     [[compression|compression]] - Enabled/Disables hardware compression
 
-mt switches used
+    mt switches used
     --version           - Displays mTapes version and copyright information (Note: author is using the name White Chapel 
                           Software, Inc.)
     -h                  - Short list of commands and syntax
     -f                  - Specify the tape drive (Windows uses the path \\.\tape# but you only need the tape# portion)  The 
                           default is tape0 if not specified
                 
-Added switches
+    Added switches
     --help              - Mimic's the Linux mt manpage, displays detailed command information and syntax.
     --newtape           - Script to execute when a new tape is required.  May be a DOS batch file or my own simple scripting 
                           language  [[mtape script|script]]
 
-New commands added:
+    New commands added:
     [[status||status]] - Prints a tabular list of files and file details and which tape they are on.
     [[write|write]]    - Writes the specified file/directory to tape starting at current location
     [[writelist|writelist]] - Writes the specified list of files to tape starting at current location
