@@ -1,5 +1,5 @@
 Example requiring interaction
-Click [[here|mTapeUnattended]] to see the unattended script.
+Click [[here|mTapeUnattended]] to see the unattended script example.
 
 
      #!mtape
