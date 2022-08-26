@@ -31,13 +31,13 @@ There are several mt commands that have been replicated:
     --version           - Displays mTapes version and copyright information (Note: author is using the name White Chapel 
                           Software, Inc.)
     -h                  - Short list of commands and syntax
-    -f                  - Specify the tape drive (Windows uses the path \\.\tape# but you only need the tape# portion)  The 
-                          default is tape0 if not specified
+    -f                  - Specify the tape drive (Windows uses the path \\.\tape# but you only need the tape# portion)  
+                          The default is tape0 if not specified
                 
     Added switches
     --help              - Mimic's the Linux mt manpage, displays detailed command information and syntax.
-    --newtape           - Script to execute when a new tape is required.  May be a DOS batch file or my own simple scripting 
-                          language  [[mtape script|script]]
+    --newtape           - Script to execute when a new tape is required.  May be a DOS batch file or my own simple 
+                          scripting language 
 
     New commands added:
     status              - Prints a tabular list of files and file details and which tape they are on.
@@ -46,9 +46,10 @@ There are several mt commands that have been replicated:
     init                - Initialized the tape library (i.e. delete database and create tables)
     delete              - Marks the specified file deleted in the tape library (not tape)
     resume              - Resumes the write from the last written file
-    append              - Seeks to the last written file and writes the specified file/directory to tape from there (same as 
-                          writefile but go to specified location first
+    append              - Seeks to the last written file and writes the specified file/directory to tape from there 
+                          (same as writefile but go to specified location first
 
+The mTape scripting language can be used for the --newtape switch.  Please see [[mtape scripting language|mtapescript]] for further details.
 
 
 
