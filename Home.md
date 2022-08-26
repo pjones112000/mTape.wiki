@@ -49,7 +49,7 @@ There are several mt commands that have been replicated:
     append              - Seeks to the last written file and writes the specified file/directory to tape from there 
                           (same as writefile but go to specified location first
 
-The mTape scripting language can be used for the --newtape switch.  Please see [[mtape scripting language|mtapescript]] for further details.
+The mTape scripting language can be used for the --newtape switch.  Please see [[mtape scripting language|mTape Scripting Language]] for further details.
 
 
 
