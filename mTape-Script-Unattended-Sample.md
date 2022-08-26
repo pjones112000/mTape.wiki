@@ -1,5 +1,5 @@
 Sample mTape script for unattended/batch use.
-Click [[here|mTape Script Attended Sample]] for the attended script sample.
+Click [[here|mTape Script Interactive Sample]] for the attended script sample.
 
      #!mtape
 
