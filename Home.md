@@ -12,20 +12,20 @@ Now, for what it CAN do:
 
 There are several mt commands that have been replicated:
 
-    [[load|load]]     - Load a tape
-    [[eject|eject]]   - Eject a tape
-    [[weof/eof|oef]]  - Write an EOF marker
-    [[fsf|fsf]]       - Forward space n file marks
-    [[bsf|bsf]]       - Backward space n file marks
-    [[rewind|rewind]] - Rewind the tape (i.e. seek location 0)
-    [[retention|retention]] - SHOULD go to the end of the tape and then rewind (untested)
-    [[eod|eod]]        - Seek to the end of data
-    [[seekl|seekl]]    - Seeks to the specified logical location on tape
-    [[tell|tell]]      - Prints the current logical location on tape
-    [[erase||erase]]   - Long erase of the tape (untested)
-    [[lock|lock]]      - Locks the tape door
-    [[unlock|unlock]]  - Unlocks the tape door
-    [[compression|compression]] - Enabled/Disables hardware compression
+    load              - Load a tape
+    eject             - Eject a tape
+    weof/eof          - Write an EOF marker
+    fsf               - Forward space n file marks
+    bsf               - Backward space n file marks
+    rewind            - Rewind the tape (i.e. seek location 0)
+    retention         - SHOULD go to the end of the tape and then rewind (untested)
+    eod               - Seek to the end of data
+    seek              - Seeks to the specified logical location on tape
+    tell              - Prints the current logical location on tape
+    erase             - Long erase of the tape (untested)
+    lock              - Locks the tape door
+    unlock            - Unlocks the tape door
+    compression       - Enabled/Disables hardware compression
 
     mt switches used
     --version           - Displays mTapes version and copyright information (Note: author is using the name White Chapel 
@@ -40,14 +40,14 @@ There are several mt commands that have been replicated:
                           language  [[mtape script|script]]
 
     New commands added:
-    [[status||status]] - Prints a tabular list of files and file details and which tape they are on.
-    [[write|write]]    - Writes the specified file/directory to tape starting at current location
-    [[writelist|writelist]] - Writes the specified list of files to tape starting at current location
-    [[init|init]]      - Initialized the tape library (i.e. delete database and create tables)
-    [[delete|delete]]  - Marks the specified file deleted in the tape library (not tape)
-    [[resume||resume]] - Resumes the write from the last written file
-    [[append|append]]  - Seeks to the last written file and writes the specified file/directory to tape from there (same as 
-                         writefile but go to specified location first
+    status              - Prints a tabular list of files and file details and which tape they are on.
+    write               - Writes the specified file/directory to tape starting at current location
+    writelist           - Writes the specified list of files to tape starting at current location
+    init                - Initialized the tape library (i.e. delete database and create tables)
+    delete              - Marks the specified file deleted in the tape library (not tape)
+    resume              - Resumes the write from the last written file
+    append              - Seeks to the last written file and writes the specified file/directory to tape from there (same as 
+                          writefile but go to specified location first
 
 
 
