@@ -44,4 +44,4 @@ Comments are prefixed with the # character and must be the first character of th
      For loops
      Code blocks
 
-[[Sample Script|mTapeInteractiveSample]]
+[[Sample Script|mTape Script Interactive Sample]]
