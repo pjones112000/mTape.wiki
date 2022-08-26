@@ -3,6 +3,7 @@ The mTape scripting language is a simplistic scripting language used my mTape to
 The file extension is irrelevant; however, the file MUST begin with #!mtape to be recognized as an mTape script.
 
 Comments are prefixed with the # character and must be the first character of the line...no in-line comments are currently allowed.
+
      MEHODS:
      KEYPRESS()       - Wait for the user to press any key.
 
