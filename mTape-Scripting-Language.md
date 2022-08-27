@@ -2,6 +2,8 @@ The mTape scripting language is a simplistic scripting language used my mTape to
 
 The file extension is irrelevant; however, the file MUST begin with #!mtape to be recognized as an mTape script.
 
+NOTE: This is documenting mTape Scripting Language version 1.0, I have since developed mTape Scripting Language version 2.0...which is documented [[here|mTape Scripting Language Version 2]].
+
 Comments are prefixed with the # character and must be the first character of the line...no in-line comments are currently allowed.
 
      MEHODS:
